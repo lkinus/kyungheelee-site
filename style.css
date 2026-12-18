@@ -15,7 +15,7 @@ img{display:block;max-width:none}
 .hero .name a{color:inherit;text-decoration:none}
 .hero .name{font-size:21px;line-height:27px;font-weight:600;color:#fff;width:61.76vw}
 .hero .intro{margin-top:45px;width:61.76vw;color:#d6d4cf}
-.hero .links{position:absolute;left:87.95vw;top:190.8px;transform:translateX(-100%);text-align:right;letter-spacing:.283px}  /* 오른쪽 끝을 이미지·본문 칼럼의 오른쪽 끝(12vw + 75.95vw)에 맞춘다 */
+.hero .links{position:absolute;left:87.95vw;top:190.8px;transform:translateX(-100%);text-align:left;letter-spacing:.283px}  /* 오른쪽 끝을 이미지·본문 칼럼의 오른쪽 끝(12vw + 75.95vw)에 맞춘다 */
 .hero .l-a{color:#fff}
 .hero .inl{visibility:hidden}
 .hero .l-b{color:#fff}
