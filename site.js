@@ -203,3 +203,15 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
   items.concat(fade).forEach(function (e) { io.observe(e); });
 })();
+
+(function () {
+  [].slice.call(document.querySelectorAll('figure.shot')).forEach(function (f) {
+    var c = f.querySelector('.cover'), img = f.querySelector('img');
+    if (!c || !img) return;
+    function fit() { c.style.bottom = 'auto'; c.style.height = img.getBoundingClientRect().height + 'px'; }
+    fit();
+    window.addEventListener('resize', fit);
+    img.addEventListener('load', fit);
+    if ('ResizeObserver' in window) new ResizeObserver(fit).observe(img);
+  });
+})();
